@@ -12,7 +12,7 @@
 | **Total** | **181 hours** | **118 hours - 245 hours** |
 | **Total (coding 8 hour days)** | **23 days** | **15 days - 31 days** |
 | **Total (coding 7 hour days)*** | **26 days** | **17 days - 35 days** |
-| **Date (provided no days off)** | **Feb 9** | **Jan 28 - Feb 23** |
+| **Date Completed (provided no days off)** | **Feb 9** | **Jan 28 - Feb 23** |
 
 **to account for emails, meetings, discussions, etc*
 
