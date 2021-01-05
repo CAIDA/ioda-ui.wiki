@@ -37,7 +37,7 @@
 -  [ ] Add option to normalize data *(2hr, 4hr)*
 -   [ ] Apply data resolution to scale data down, and add a resolution legend to bottom left *(4hr, 8hr)*
 -   [ ] Add zoom capability *(2hr, 4hr)*
--   [ ] Style lines to be thinner, with data points populated as dots, similar in style to v1 *(1hr, 2hr)*
+-   [x] Style lines to be thinner, with data points populated as dots, similar in style to v1 *(1hr, 2hr)*
 
 ## Map Component
 |Average Estimation| Estimation Range  |
