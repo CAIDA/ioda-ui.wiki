@@ -7,12 +7,12 @@
 | Control Panel  Component | 28 | 18.5 - 37 |
 | Global Setup | 8 | 5 - 10 |
 | Home Page | 1 | 1 - 2 |
-| Dashboard Page | 8 | 5.5 - 11 |
+| Dashboard Page | 12 | 8.5 - 17 |
 | Entity Page | 103 | 65.5 - 140 |
 | **Total** | **181 hours** | **118 hours - 245 hours** |
-| **Total (coding 8 hour days)** | **23 days** | **15 days - 31 days** |
-| **Total (coding 7 hour days)*** | **26 days** | **17 days - 35 days** |
-| **Date Completed (provided no days off)** | **Feb 9** | **Jan 28 - Feb 23** |
+| **Total (coding 8 hour days)** | **23 days** | **15 days - 32 days** |
+| **Total (coding 7 hour days)*** | **27 days** | **17 days - 36 days** |
+| **Date Completed (provided no days off)** | **Feb 10** | **Jan 29 - Feb 24** |
 
 **to account for emails, meetings, discussions, etc*
 
@@ -76,13 +76,13 @@
 ## Dashboard Page
 |Average Estimation| Estimation Range  |
 |--|--|
-| 8 hrs | 5.5 - 11 hrs |
+| 12 hrs | 8.5 - 17 hrs |
 -   [ ] Add icons for view changer *(1hr, 2hr)*
 -   [ ] Add modal feature for tab *(2hr, 4hr)*
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(0.5hr, 1hr)*
--   [ ] Get all entities with outages on map in tab to populate all data instead of only visible in table *(1hr, 2hr)*
-    -   Need API update from Mingwei
+-   [ ] Get all entities with outages on map in tab to populate all data instead of only visible in table *(2hr, 4hr)*
+-   [ ] Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
         
 
 ## Entity Page
