@@ -6,7 +6,7 @@
 | Table Component | 8 | 5.5 - 11 |
 | XY Chart Component | 17 | 11.5 - 23 |
 | Map Component | 8 | 5.5 - 11 |
-| Time Series  Component | 14 | 10 - 20 |
+| Stacked Horizon Component | 14 | 10 - 20 |
 | Control Panel  Component | 28 | 18.5 - 37 |
 | Global Setup | 8 | 5 - 10 |
 | Home Page | 1 | 1 - 2 |
@@ -50,7 +50,7 @@
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
 -   [ ] Add hover notes over entity outages that display entity name and score *(1hr, 2hr)*
 
-## Time Series Component
+## Stacked Horizon Component
 |Average Estimation| Estimation Range  |
 |--|--|
 | 14 hrs | 10 - 20 hrs |
