@@ -1,3 +1,5 @@
+- Test: https://test.v2.ioda.caida.org/
+- Dev: https://dev.v2.ioda.caida.org/
 
 | Website Piece | Estimation (hrs) | Range (hrs) |
 |--|--|--|
