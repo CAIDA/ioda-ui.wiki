@@ -4,13 +4,13 @@
 | Table Component | 8 | 5.5 - 11 |
 | XY Chart Component | 17 | 11.5 - 23 |
 | Map Component | 8 | 5.5 - 11 |
-| Time Series  Component | 12 | 9 - 18 |
+| Time Series  Component | 14 | 10 - 20 |
 | Control Panel  Component | 28 | 18.5 - 37 |
 | Global Setup | 8 | 5 - 10 |
 | Home Page | 1 | 1 - 2 |
 | Dashboard Page | 12 | 8.5 - 17 |
 | Entity Page | 103 | 65.5 - 140 |
-| **Total** | **193 hours** | **127 hours - 263 hours** |
+| **Total** | **195 hours** | **128 hours - 265 hours** |
 | **Total (coding 8 hour days)** | **23 days** | **16 days - 33 days** |
 | **Total (coding 7 hour days)*** | **27 days** | **18 days - 37 days** |
 | **Date Completed (provided no days off)** | **Feb 12** | **Feb 03 - Feb 26** |
@@ -51,12 +51,13 @@
 ## Time Series Component
 |Average Estimation| Estimation Range  |
 |--|--|
-| 12 hrs | 9 - 18 hrs |
+| 14 hrs | 10 - 20 hrs |
 -   [ ] Sync up time series displayed with what's currently displayed on table when there is too much data to be able to display all. *(4h, 8h)*
     - Mostly an issue with ASNs on the Dashboard currently
 -   [ ] Add more plot points/extend the hover effect of the plot line *(1hr, 2hr)*
 -   [ ] Set up resolution scaling *(2hr, 4hr)*
 -   [ ] Convert entity code to to be human readable *(1hr, 2hr)*
+-   [ ] Ability to select which data sources are present *(1hr, 2hr)*
 -   [ ] Allow hover data to be viewed across all bands when hovering on any part of the chart *(1hr, 2hr)*
 
 ## Control Panel Component
