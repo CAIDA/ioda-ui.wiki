@@ -4,15 +4,16 @@
 | Table Component | 8 | 5.5 - 11 |
 | XY Chart Component | 17 | 11.5 - 23 |
 | Map Component | 8 | 5.5 - 11 |
+| Time Series  Component | 8 | 6 - 12 |
 | Control Panel  Component | 28 | 18.5 - 37 |
 | Global Setup | 8 | 5 - 10 |
 | Home Page | 1 | 1 - 2 |
 | Dashboard Page | 12 | 8.5 - 17 |
 | Entity Page | 103 | 65.5 - 140 |
-| **Total** | **181 hours** | **118 hours - 245 hours** |
-| **Total (coding 8 hour days)** | **23 days** | **15 days - 32 days** |
-| **Total (coding 7 hour days)*** | **27 days** | **17 days - 36 days** |
-| **Date Completed (provided no days off)** | **Feb 10** | **Jan 29 - Feb 24** |
+| **Total** | **189 hours** | **124 hours - 257 hours** |
+| **Total (coding 8 hour days)** | **23 days** | **16 days - 33 days** |
+| **Total (coding 7 hour days)*** | **27 days** | **18 days - 37 days** |
+| **Date Completed (provided no days off)** | **Feb 11** | **Feb 02 - Feb 25** |
 
 **to account for emails, meetings, discussions, etc*
 
@@ -46,6 +47,14 @@
 -   [ ] Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
 -   [ ] Add hover notes over entity outages that display entity name and score *(1hr, 2hr)*
+
+## Time Series Component
+|Average Estimation| Estimation Range  |
+|--|--|
+| 8 hrs | 6 - 12 hrs |
+-   [ ] Sync up time series displayed with what's currently displayed on table when there is too much data to be able to display all. *(4h, 8h)*
+    - Mostly an issue with ASNs on the Dashbaord currently
+-   [ ] Add more plot points/extend the hover effect of the plotline *(2hr, 4hr)*
 
 ## Control Panel Component
 |Average Estimation| Estimation Range  |
