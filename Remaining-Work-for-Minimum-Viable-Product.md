@@ -34,13 +34,13 @@
 |Average Estimation| Estimation Range  |
 |--|--|
 | 17 hrs | 11.5 - 23 hrs |
- - [ ] Update XY Chart to display X axis in local timezone. *(1hr, 2hr)*
--  [ ] Fix title for XY chart section *(0.5hr, 1 hr)*
+ - [x] Update XY Chart to display X axis in local timezone. *(1hr, 2hr)*
+-  [x] Fix title for XY chart section *(0.5hr, 1 hr)*
 -  [ ] Make XY Chart height dynamic based on screen width *(1hr,2hr)*
 -  [ ] Add option to normalize data *(2hr, 4hr)*
 -   [ ] Apply data resolution to scale data down, and add a resolution legend to bottom left *(4hr, 8hr)*
--   [ ] Add zoom capability *(2hr, 4hr)*
--   [ ] Style lines to be thinner, with data points populated as dots, similar in style to v1 *(1hr, 2hr)*
+-   [x] Add zoom capability *(2hr, 4hr)*
+-   [x] Style lines to be thinner, with data points populated as dots, similar in style to v1 *(1hr, 2hr)*
 
 ## Map Component
 |Average Estimation| Estimation Range  |
@@ -56,10 +56,9 @@
 | 14 hrs | 10 - 20 hrs |
 -   [ ] Sync up time series displayed with what's currently displayed on table when there is too much data to be able to display all. *(4h, 8h)*
     - Mostly an issue with ASNs on the Dashboard currently
--   [ ] Add more plot points/extend the hover effect of the plot line *(1hr, 2hr)*
+-   [x] Add more plot points/extend the hover effect of the plot line *(1hr, 2hr)*
 -   [ ] Set up resolution scaling *(2hr, 4hr)*
--   [ ] Convert entity code to to be human readable *(1hr, 2hr)*
--   [ ] Ability to select which data sources are present *(1hr, 2hr)*
+-   [x] Convert entity code to to be human readable *(1hr, 2hr)*
 -   [ ] Allow hover data to be viewed across all bands when hovering on any part of the chart *(1hr, 2hr)*
 
 ## Control Panel Component
@@ -78,7 +77,7 @@
 -   [ ] Add Dashboard button to nav (0.5hr, 1hr)
 -   [ ] Create Footer Content (1hr, 2hr)
 -   [ ] Update Favicon (0.5hr, 1hr)
--   [ ] Contemplate removing parameter to constrict max grid width (1hr, 2hr)
+-   [ ] Remove parameter to constrict max-grid width (1hr, 2hr)
 -   [ ] Google Setup (2hr, 4hr) 
 
 ## Home Page
@@ -96,7 +95,7 @@
 -   [ ] Add modal feature for tab *(2hr, 4hr)*
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(0.5hr, 1hr)*
--   [ ] Get all entities with outages on map in tab to populate all data instead of only visible in table *(2hr, 4hr)*
+-   [x] Get all entities with outages on map in tab to populate all data instead of only visible in table *(2hr, 4hr)*
 -   [ ] Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
         
 
@@ -104,13 +103,11 @@
 |Average Estimation| Estimation Range  |
 |--|--|
 | 103 hrs | 65.5 - 140 hrs |
--   [ ] Entity Page Title and Title for overview row (0.5hr, 1hr)
+-   [x] Entity Page Title and Title for overview row (0.5hr, 1hr)
 -   [ ] Add Loading state to all data-based visuals (1hr, 2hr)
--   [ ] Populate ASN Summary Table with relatedTo Entity information (1hr, 2hr)
-    -   Need API update from Mingwei
--   [ ] Populate Region Map with relatedTo Entity information (2hr, 4hr)
-    -   Need API update from Mingwei
--   [ ] Add full-size popup window component functionality (2hr, 4hr)
+-   [ ] Populate ASN Summary Table with relatedTo Entity information (2hr, 4hr)
+-   [x] Populate Region Map with relatedTo Entity information (8hr, 16hr)
+-   [x] Add full-size popup window component functionality (2hr, 4hr)
 -   On Country Type/Region Type
     -   ASN Panel
         -   [ ] ASN Summary Table related to entity (1hr, 2hr)
