@@ -6,11 +6,11 @@
 | Table Component | 4 | 2.5 - 5 |
 | Map Component | 3 | 2 - 4 |
 | Global Setup | 1.5 | 1 - 2 |
-| Dashboard Page | 7 | 4 - 8 |
+| Dashboard Page | 8 | 6 - 10 |
 | Entity Page | 101 | 70 - 132 |
 | **Total (hours)** | **116.5 hours** | **79.5 hours - 151 hours** |
-| **Total (days)** | **17 days** | **12 days - 22 days** |
-| **Date Completed (provided no days off)** | **Feb 9** | **Feb 04 - Feb 19** |
+| **Total (days)** | **18 days** | **13 days - 22 days** |
+| **Date Completed (provided no days off)** | **Feb 10** | **Feb 05 - Feb 19** |
 
 
 ## Table Component
@@ -63,6 +63,7 @@
 -   [ ] ❗Remove parameter to constrict max-grid width (1hr, 2hr)
 -   [ ] Google Setup (2hr, 4hr) 
 
+
 ## Home Page
 |Average Estimation| Estimation Range  |
 |--|--|
@@ -80,7 +81,7 @@
 -   [ ] Update page title to reflect time period *(0.5hr, 1hr)*
 -   [ ] ❗Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
 -   [ ] ❗Update UI with new api updates for populating events in stacked horizon time series *(2hr, 4hr)*
-        
+-   [ ] ❗host leaflet stylesheet locally *(2hr, 4hr)*      
 
 ## Entity Page
 |Average Estimation| Estimation Range  |
