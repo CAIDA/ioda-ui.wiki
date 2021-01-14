@@ -1,24 +1,16 @@
 - Test: https://test.v2.ioda.caida.org/
 - Dev: https://dev.v2.ioda.caida.org/
 
-| Website Piece | Estimation (hrs) | Range (hrs) |
+| ❗Priority Website Piece | Estimation (hrs) | Range (hrs) |
 |--|--|--|
-| Table Component | 8 | 5.5 - 11 |
-| XY Chart Component | 17 | 11.5 - 23 |
-| Map Component | 8 | 5.5 - 11 |
-| Stacked Horizon Component | 14 | 10 - 20 |
-| Control Panel  Component | 28 | 18.5 - 37 |
-| Global Setup | 8 | 5 - 10 |
-| Home Page | 1 | 1 - 2 |
-| Dashboard Page | 12 | 8.5 - 17 |
-| Entity Page | 103 | 65.5 - 140 |
-| **Total** | **195 hours** | **128 hours - 265 hours** |
-| **Total (coding 8 hour days)** | **23 days** | **16 days - 33 days** |
-| **Total (coding 7 hour days)*** | **27 days** | **18 days - 37 days** |
-| **Date Completed (provided no days off)** | **Feb 12** | **Feb 03 - Feb 26** |
-
-**to account for emails, meetings, discussions, etc*
-
+| Table Component | 4 | 2.5 - 5 |
+| Map Component | 3 | 2 - 4 |
+| Global Setup | 1.5 | 1 - 2 |
+| Dashboard Page | 7 | 4 - 8 |
+| Entity Page | 101 | 70 - 132 |
+| **Total (hours)** | **116.5 hours** | **79.5 hours - 151 hours** |
+| **Total (days)** | **17 days** | **12 days - 22 days** |
+| **Date Completed (provided no days off)** | **Feb 9** | **Feb 04 - Feb 19** |
 
 
 ## Table Component
@@ -44,14 +36,13 @@
 | 8 hrs | 5 - 10 hrs |
 -   [ ] Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
--   [ ] ❗Add hover notes over entity outages that display entity name and score *(1hr, 2hr)*
+-   [ ] ❗Add hover notes over entity outages that display entity name and score *(2hr, 4hr)*
 
 ## Stacked Horizon Component
 |Average Estimation| Estimation Range  |
 |--|--|
-| 14 hrs | 10 - 20 hrs |
--   [ ] Set up resolution scaling *(2hr, 4hr)*
--   [ ] Allow hover data to be viewed across all bands when hovering on any part of the chart *(1hr, 2hr)*
+| 1 hrs | 0.5 - 1 hrs |
+-   [ ] Add styled divider to differentiate each series *(0.5h, 1h)*
 
 ## Control Panel Component
 |Average Estimation| Estimation Range  |
@@ -88,6 +79,7 @@
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(0.5hr, 1hr)*
 -   [ ] ❗Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
+-   [ ] ❗Update UI with new api updates for populating events in stacked horizon time series *(2hr, 4hr)*
         
 
 ## Entity Page
@@ -113,10 +105,10 @@
     -   Country Panel
         -   [ ] ❗Country Summary table related to ASN (2hr, 4hr)
         -   Country Popup Content
-            -   [ ] ❗List of all Countries related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
-            -   [ ] ❗Stacked Horizon Graph of all related countries raw feeds sorted by Outage Data high score (8hr, 16hr)
-            -   [ ] ❗Map of country outages (4hr, 8hr)
-            -   [ ] Divider to manage height of each visual (2hr, 4hr)
+            -  [ ] ❗List of all Countries related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
+            -  [ ] ❗Stacked Horizon Graph of all related countries raw feeds sorted by Outage Data high score (8hr, 16hr)
+            -  [ ] ❗Map of country outages (4hr, 8hr)
+            -  [ ] Divider to manage height of each visual (2hr, 4hr)
     -   Region Panel
         -   [ ] ❗Region Summary table related to ASN (2h, 4hr)
         -   Region Popup Content
