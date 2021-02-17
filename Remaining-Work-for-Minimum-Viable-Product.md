@@ -36,7 +36,7 @@
 | 8 hrs | 5 - 10 hrs |
 -   [ ] Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
--   [ ] ❗Add hover notes over entity outages that display entity name and score *(2hr, 4hr)*
+-   [x] ❗Add hover notes over entity outages that display entity name and score *(2hr, 4hr)*
 
 ## Stacked Horizon Component
 |Average Estimation| Estimation Range  |
@@ -81,7 +81,7 @@
 -   [ ] Update page title to reflect time period *(0.5hr, 1hr)*
 -   [ ] ❗Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
 -   [ ] ❗Update UI with new api updates for populating events in stacked horizon time series *(2hr, 4hr)*
--   [ ] ❗host leaflet stylesheet locally *(2hr, 4hr)*      
+-   [x] ❗host leaflet stylesheet locally *(2hr, 4hr)*      
 
 ## Entity Page
 |Average Estimation| Estimation Range  |
