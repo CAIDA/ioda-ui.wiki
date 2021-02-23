@@ -104,17 +104,17 @@
     -   [ ] Divider to manage height of each visual (2hr, 4hr)
 -   On AS Type
     -   Country Panel
-        -   [ ] ❗Country Summary table related to ASN (2hr, 4hr)
+        -   [x] ❗Country Summary table related to ASN (2hr, 4hr)
         -   Country Popup Content
-            -  [ ] ❗List of all Countries related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
+            -  [x] ❗List of all Countries related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
             -  [ ] ❗Stacked Horizon Graph of all related countries raw feeds sorted by Outage Data high score (8hr, 16hr)
             -  [ ] ❗Map of country outages (4hr, 8hr)
             -  [ ] Divider to manage height of each visual (2hr, 4hr)
     -   Region Panel
-        -   [ ] ❗Region Summary table related to ASN (2h, 4hr)
+        -   [x] ❗Region Summary table related to ASN (2h, 4hr)
         -   Region Popup Content
-            -   [ ] ❗Summary table of related Region outages to entity (2hr, 4hr)
+            -   [x] ❗Summary table of related Region outages to entity (2hr, 4hr)
                 -   (entity’s country when region)
-        -   [ ] ❗List of all Regions related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
-        -   [ ] ❗Map of regional outages (4hr, 8hr)
+        -   [x] ❗List of all Regions related to ASN in style of the Summary Table sorted by highest outage score, with a new column to toggle visibility in the stacked horizon graph on and off (4hr, 8hr)
+        -   [x] ❗Map of regional outages (4hr, 8hr)
         -   [ ] Divider to manage height of each visual (-hr, -hr)
