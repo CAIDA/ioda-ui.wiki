@@ -23,7 +23,7 @@
 |Average Estimation| Estimation Range  |
 |--|--|
 | 8 hrs | 5 - 10 hrs |
--   [ ] Update color scheme on map outages *(2hr, 4hr)*
+-   [ ] ❗Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
 
 ## Stacked Horizon Component
