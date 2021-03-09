@@ -9,7 +9,6 @@
  - [ ] Put overallScore in summary table pop up *(1hr, 2hr)*
  - [ ] Grey out prev/next buttons when the limit is reached *(2 hr, 4hr)*
  - [ ] ❗Display a message when returning no results, common with alerts and events *(0.5hr, 1hr)*
- - [ ] ❗Add IP count column on summary table when entityType is an AS *(2hr, 4hr)*
 
 ## XY Chart Component
 |Average Estimation| Estimation Range  |
