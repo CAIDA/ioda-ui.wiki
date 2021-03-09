@@ -60,12 +60,11 @@
 ## Dashboard Page
 |Average Estimation| Estimation Range  |
 |--|--|
-| 12 hrs | 8.5 - 17 hrs |
+| 8 hrs | 5 - 10 hrs |
 -   [ ] Add icons for view changer *(1hr, 2hr)*
 -   [ ] Add modal feature for tab *(2hr, 4hr)*
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(1hr, 2hr)*
--   [ ] ❗Update Summary table to make additional api call once user gets to end of list via table pagination *(2hr, 4hr)*
 -   [ ] ❗Update UI with new api updates for populating events in stacked horizon time series *(2hr, 4hr)*   
 
 ## Entity Page
