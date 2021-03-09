@@ -24,6 +24,7 @@
 | 8 hrs | 5 - 10 hrs |
 -   [ ] ❗Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
+-   [ ] Zoom map to destination on entity page *(2hr, 4hr)*
 
 ## Stacked Horizon Component
 |Average Estimation| Estimation Range  |
