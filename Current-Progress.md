@@ -8,7 +8,7 @@
 | 8 hrs | 5.5 - 11 hrs |
  - [ ] Put overallScore in summary table pop up *(1hr, 2hr)*
  - [ ] Grey out prev/next buttons when the limit is reached *(2 hr, 4hr)*
- - [ ] ❗Display a message when returning no results, common with alerts and events *(0.5hr, 1hr)*
+ - [ ] ❗Display a message when returning no results for each table instance, common with alerts and events *(0.5hr, 1hr)*
 
 ## XY Chart Component
 |Average Estimation| Estimation Range  |
