@@ -48,7 +48,6 @@
 -   [ ] Add Dashboard button to nav (0.5hr, 1hr)
 -   [ ] Create Footer Content (1hr, 2hr)
 -   [ ] Update Favicon (0.5hr, 1hr)
--   [ ] ❗Remove parameter to constrict max-grid width (1hr, 2hr)
 -   [ ] Google Setup (2hr, 4hr) 
 
 ## Home Page
