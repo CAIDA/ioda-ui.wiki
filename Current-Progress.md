@@ -65,7 +65,6 @@
 -   [ ] Add modal feature for tab *(2hr, 4hr)*
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(1hr, 2hr)*
--   [ ] ❗Update UI with new api updates for populating events in stacked horizon time series *(2hr, 4hr)*   
 
 ## Entity Page
 |Average Estimation| Estimation Range  |
