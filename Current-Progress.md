@@ -49,6 +49,7 @@
 -   [ ] Create Footer Content (1hr, 2hr)
 -   [ ] Update Favicon (0.5hr, 1hr)
 -   [ ] Google Setup (2hr, 4hr) 
+-   [ ] Abort api calls when it makes sense to do so ()
 
 ## Home Page
 |Average Estimation| Estimation Range  |
@@ -73,5 +74,4 @@
 
 -   On Modal
     -  [ ] Ability to toggle on and off entities based on what is selected in the table (4hr, 8hr)
-    -  [ ] ❗Stacked Horizon Graph of all related countries/Regions/ASNs raw feeds sorted by Outage Data high score (8hr, 16hr)
     -  [ ] Divider to manage height of each visual (2hr, 4hr)
