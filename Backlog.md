@@ -8,7 +8,6 @@
 | 8 hrs | 5.5 - 11 hrs |
  - [ ] Put overallScore in summary table pop up *(1hr, 2hr)*
  - [ ] Grey out prev/next buttons when the limit is reached *(2 hr, 4hr)*
- - [ ] ❗Display a message when returning no results for each table instance, common with alerts and events *(0.5hr, 1hr)*
 
 ## XY Chart Component
 |Average Estimation| Estimation Range  |
@@ -22,9 +21,7 @@
 |Average Estimation| Estimation Range  |
 |--|--|
 | 8 hrs | 5 - 10 hrs |
--   [ ] ❗Update color scheme on map outages *(2hr, 4hr)*
 -   [ ] Make height dynamic based on screen width *(2hr, 4hr)*
--   [ ] Zoom map to destination on entity page *(2hr, 4hr)*
 
 ## Stacked Horizon Component
 |Average Estimation| Estimation Range  |
@@ -49,7 +46,6 @@
 -   [ ] Create Footer Content (1hr, 2hr)
 -   [ ] Update Favicon (0.5hr, 1hr)
 -   [ ] Google Setup (2hr, 4hr) 
--   [ ] Abort api calls when it makes sense to do so ()
 
 ## Home Page
 |Average Estimation| Estimation Range  |
@@ -67,11 +63,7 @@
 -   [ ] Add Loading state to all data-based visuals *(1hr, 2hr)*
 -   [ ] Update page title to reflect time period *(1hr, 2hr)*
 
-## Entity Page
-|Average Estimation| Estimation Range  |
-|--|--|
-| 22 hrs | 14 - 28 hrs |
+
 
 -   On Modal
-    -  [ ] Ability to toggle on and off entities based on what is selected in the table (4hr, 8hr)
     -  [ ] Divider to manage height of each visual (2hr, 4hr)
