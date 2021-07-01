@@ -2,7 +2,7 @@ Alberto mentioned in a meeting on 1 July 2021 -
 > It would be useful in the graphs to have 4 lines instead of 3. Modifying only the xy plot call to get 4 datasources. That means the api would return 4 for the xy plot only, and not necessarily for the tables.
 
 ### New datasource checklist
-##### ETA with completing this list for a new datasource would be ~ 1-3 days.
+##### _ETA with completing this list for a new datasource would be ~ 1-3 days._
 
 ### Entity.js
 * constructor()
