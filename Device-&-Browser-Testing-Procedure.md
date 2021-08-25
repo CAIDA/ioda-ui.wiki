@@ -1,11 +1,11 @@
-Nav
+### Nav
 * Elements link out to correct destinations
 * Menu collapses at a breakpoint, slides out when pushed
 * Menu button animations turn button into hamburger menu when closed, x button when opened
 * Logo remains properly sized
 * Styling matches and elements are inline
 
-Home Page
+### Home Page
 * Content breaks down at various screen sizes
 * Search bar
   * results preload when typing, updating each character change
@@ -24,7 +24,7 @@ Home Page
   * Links are working, images size correctly
   * Styling matches and elements are inline
 
-Dashboard
+### Dashboard
 * Content breaks down at various screen sizes
 * Search bar (same as above)
 * Time Range
@@ -43,7 +43,7 @@ Dashboard
   * Styling matches and elements are inline
   * Tooltips populate content that doesn't overflow off of the screen
 
-Entity
+### Entity
 * Search bar and Time Range (same as above)
 * Make sure tooltips display and all content is visible
 * Styling matches and elements are inline
@@ -76,6 +76,6 @@ Entity
   * Tooltip and close button work, display properly.
   * Styling matches and elements are inline
   * Content breaks down at various screen sizes
-Static Pages
+### Static Pages
 * Content displays as expected, doesn't run off of screen
 * Content breaks down at various screen sizes
