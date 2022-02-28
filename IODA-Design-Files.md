@@ -1,3 +1,7 @@
+### Sitemap
+![IODA_flowchart-v5-FINAL](https://user-images.githubusercontent.com/30266581/156021469-f207ef1a-1cc8-4d42-acab-b6fa2f703b8d.png)
+
+
 ### Lo-fi Prototype
 Available at https://7ygceu.axshare.com/
 
